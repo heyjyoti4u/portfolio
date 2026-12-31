@@ -1,0 +1,20 @@
+<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#202022"/>
+      <stop offset="100%" stop-color="#121212"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#ffdb70" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffdb70" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="300" fill="url(#bg1)"/>
+  <rect width="600" height="300" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="598" height="298" fill="none" stroke="#383838" stroke-width="1"/>
+  <path d="M24 24 L24 48 M24 24 L48 24" stroke="#ceb15a" stroke-width="2" fill="none" opacity="0.8"/>
+  <path d="M576 276 L576 252 M576 276 L552 276" stroke="#ceb15a" stroke-width="2" fill="none" opacity="0.8"/>
+  
+  <text x="24" y="190" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" fill="#ffffff">Pratibadi</text>
+  <text x="24" y="226" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="17" fill="#d6d6d6">Sports and entertainment columns</text>
+</svg>
