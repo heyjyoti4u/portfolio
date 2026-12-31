@@ -301,7 +301,7 @@
           <ul class="project-list">
             <li class="project-item active" data-filter-item data-category="media management">
               <a href="https://www.instagram.com/moctale.in/" target="_blank" rel="noopener">
-                <figure class="project-img"><img src="./assets/images/work-moctale.svg" alt="Moctale.in" loading="lazy"></figure>
+                <figure class="project-img"><img src="./assets/images/work-moctale.svg" alt="Moctale.in" loading="lazy"><img class="brand-logo" src="https://www.moctale.in/apple-touch-icon-180x180.png" alt="Moctale logo" loading="lazy" onerror="this.remove()"></figure>
                 <h3 class="project-title" style="text-transform: none;">Moctale.in</h3>
                 <p class="project-category">Media management</p>
               </a>
@@ -323,9 +323,12 @@
           </ul>
 
           <div class="moctale-links">
-            <p class="reels-intro">Moctale — follow the platform I work with:</p>
+            <img class="moctale-logo" src="https://www.moctale.in/apple-touch-icon-180x180.png" alt="Moctale logo" onerror="this.remove()">
             <a class="social-pill" href="https://www.instagram.com/moctale.in/" target="_blank" rel="noopener">
-              <ion-icon name="logo-instagram"></ion-icon><span>@moctale.in on Instagram</span>
+              <ion-icon name="logo-instagram"></ion-icon><span>@moctale.in</span>
+            </a>
+            <a class="social-pill" href="https://discord.com/invite/pZm9aGhQVA" target="_blank" rel="noopener">
+              <ion-icon name="logo-discord"></ion-icon><span>Moctale Discord community</span>
             </a>
           </div>
         </section>
@@ -335,12 +338,22 @@
           <p class="reels-intro">Two Reels demonstrating my content approach, pacing, and story-driven packaging.</p>
           <ul class="reels-list">
             <li class="reel-item">
-              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DeZP22-sowr/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;margin:0;max-width:540px;min-width:280px;width:100%;"></blockquote>
-              <a class="reel-link" href="https://www.instagram.com/reel/DeZP22-sowr/" target="_blank" rel="noopener">Watch Reel 1 on Instagram</a>
+              <a class="reel-card" href="https://www.instagram.com/reel/DeZP22-sowr/" target="_blank" rel="noopener" aria-label="Watch Reel 1 on Instagram">
+                <img class="reel-cover" src="https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DeZP22-sowr/thumbnail.webp" alt="Reel 1 cover" loading="lazy" onerror="this.remove()">
+                <span class="reel-play"><ion-icon name="play"></ion-icon></span>
+                <span class="reel-badge">Reel 1</span>
+              </a>
+              <p class="reel-caption">Moctale &middot; @moctale.in</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DeZP22-sowr/" target="_blank" rel="noopener">Watch on Instagram</a>
             </li>
             <li class="reel-item">
-              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfW-JPsoPUR/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;margin:0;max-width:540px;min-width:280px;width:100%;"></blockquote>
-              <a class="reel-link" href="https://www.instagram.com/reel/DfW-JPsoPUR/" target="_blank" rel="noopener">Watch Reel 2 on Instagram</a>
+              <a class="reel-card" href="https://www.instagram.com/reel/DfW-JPsoPUR/" target="_blank" rel="noopener" aria-label="Watch Reel 2 on Instagram">
+                <img class="reel-cover" src="https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DfW-JPsoPUR/thumbnail.webp" alt="Reel 2 cover" loading="lazy" onerror="this.remove()">
+                <span class="reel-play"><ion-icon name="play"></ion-icon></span>
+                <span class="reel-badge">Reel 2</span>
+              </a>
+              <p class="reel-caption">Moctale &middot; @badal_bnftv</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DfW-JPsoPUR/" target="_blank" rel="noopener">Watch on Instagram</a>
             </li>
           </ul>
         </section>
@@ -424,7 +437,6 @@
   </main>
 
   <script src="./assets/js/script.js"></script>
-  <script async src="https://www.instagram.com/embed.js"></script>
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 </body>
